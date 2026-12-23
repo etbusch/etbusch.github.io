@@ -1,7 +1,8 @@
 {
-    "subject": "acct:tailscale@etbus.ch
+    "subject": "acct:tailscale@etbus.ch",
+    "links": [
         {
-            "href": "https://authn.h.etbus.ch/application/o/tailscale/",
+            "href": "https://authentik.company/application/o/tailscale/",
             "rel": "http://openid.net/specs/connect/1.0/issuer"
         }
     ]
